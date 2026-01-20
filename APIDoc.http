@@ -1,0 +1,36 @@
+GET http://127.0.0.1:8000/employees/
+Accept: application/json
+
+###
+POST  http://127.0.0.1:8000/employees/
+Content-Type: application/json
+
+{
+    "title" : "chandru",
+    "department": "Mechine Learning",
+    "salary" : 45000,
+    "location" : "Kochi",
+    "experience" : 2,
+    "age" : 24,
+    "email" : "chandru24@gmail.com",
+    "phone": 9876543213
+}
+
+###Get one record
+
+GET http://127.0.0.1:8000/wrokers/2/
+Accept: application/json
+
+### Update record
+
+PUT  http://127.0.0.1:8000/wrokers/1/
+Content-Type: application/json
+
+{
+    "salary" : 70000,
+    "experience" : 3
+}
+
+### Delete record
+
+DELETE http://127.0.0.1:8000/wrokers/4/
